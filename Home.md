@@ -1,13 +1,19 @@
 Welcome to the eslint-config-appnexus wiki!
 
-## Semver rules
+## Semver Rules
 
-### Changes considered Major
-* New rules set as the **error** level (New rules should be introduced with the **warn** level as a minor version update)
-* Changing the status of rules to the **error** level
-* New peer dependencies
+### Changes Considered Major
 
-### Changes considered Minor
-* New rules set as the **warn** level
-* Existing rules changed from **error** to **warn**
-* Removal of peer dependencies
+* Added rule with the **error** level (New rules should be introduced with the **warn** level as a minor version update)
+* Rule level changed to the **error**
+* Added dependencies
+* Added peer dependencies
+
+### Changes Considered Minor
+
+* Added rule with the **warn** level
+* Rule level changed from **error** to **warn**
+* Removed rules
+* Removed dependencies
+* Removed peer dependencies
+* Added dev dependencies
