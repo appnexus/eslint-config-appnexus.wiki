@@ -18,3 +18,7 @@ Welcome to the eslint-config-appnexus wiki!
 * Removed dependencies
 * Removed peer dependencies
 * Added dev dependencies
+
+### Changes Considered Patches
+
+* Relaxed rule option changes that are non-breaking
