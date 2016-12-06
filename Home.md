@@ -1,6 +1,6 @@
 Welcome to the eslint-config-appnexus wiki!
 
-## Semver Rules
+## Semver Policy
 
 ### Changes Considered Major
 
