@@ -5,8 +5,8 @@ Welcome to the eslint-config-appnexus wiki!
 ### Changes Considered Major
 
 * Major version bump for the eslint dependency
-* Added rule with the **error** level (New rules should be introduced with the **warn** level as a minor version update)
-* Rule level changed to the **error**
+* Added a rule with the **error** level (New rules should be introduced first with the **warn** level with a minor version update)
+* Rule level changed to **error**
 * Added dependencies
 * Added peer dependencies
 
@@ -22,3 +22,4 @@ Welcome to the eslint-config-appnexus wiki!
 ### Changes Considered Patches
 
 * Relaxed rule option changes that are non-breaking
+* Non-breaking bug fixes
